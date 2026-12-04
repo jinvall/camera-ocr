@@ -1,0 +1,6 @@
+{
+  "name": "LensOCR",
+  "description": "Direct camera OCR app with live CameraX preview, image preprocessing controls, and on-device text recognition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">LensOCR</string>
+    <string name="tagline_subtitle">Direct Camera Text Scanner</string>
+
+    <!-- Camera & Permission -->
+    <string name="permission_title">Camera Access Required</string>
+    <string name="permission_body">LensOCR captures documents directly from your device camera for on-device text recognition without uploading files.</string>
+    <string name="permission_grant_button">Enable Camera</string>
+    <string name="permission_settings_button">Open App Settings</string>
+    <string name="permission_denied_banner">Camera permission is denied. Enable it in Settings to use live preview.</string>
+    <string name="no_camera_title">No Camera Detected</string>
+    <string name="no_camera_body">No usable camera hardware was found on this device. Connect or enable a camera and retry detection.</string>
+    <string name="retry_camera_button">Retry Camera</string>
+
+    <!-- Controls -->
+    <string name="action_capture">Capture</string>
+    <string name="action_run_ocr">Run OCR</string>
+    <string name="action_rerun_ocr">Re-run OCR</string>
+    <string name="action_retake">Retake</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_save_txt">Save TXT</string>
+    <string name="action_tune">Preprocess</string>
+    <string name="action_rotate">Rotate 90°</string>
+    <string name="action_switch_camera">Switch Camera</string>
+    <string name="action_toggle_flash">Toggle Flash</string>
+    <string name="action_clear_text">Clear</string>
+
+    <!-- View Toggles -->
+    <string name="view_processed">Processed</string>
+    <string name="view_original">Original</string>
+    <string name="label_captured_frame">Captured Frame</string>
+    <string name="label_live_preview">Live Preview</string>
+    <string name="label_extracted_text">Extracted Text</string>
+
+    <!-- Preprocessing & OCR Options -->
+    <string name="sheet_preprocessing_title">Preprocessing &amp; OCR Settings</string>
+    <string name="preset_label">Quick Presets</string>
+    <string name="option_grayscale">Grayscale</string>
+    <string name="option_adaptive_threshold">Adaptive Threshold</string>
+    <string name="option_denoise">Noise Reduction</string>
+    <string name="option_sharpen">Sharpen Edges</string>
+    <string name="option_contrast">Contrast Boost</string>
+    <string name="option_upscale">Text Enlargement</string>
+    <string name="option_layout_mode">Reading Layout</string>
+    <string name="option_auto_ocr">Auto-run OCR on capture</string>
+
+    <!-- Status Messages -->
+    <string name="status_camera_initializing">Initializing camera…</string>
+    <string name="status_camera_ready_fmt">Camera ready (%1$s • %2$d detected)</string>
+    <string name="status_camera_unavailable">Camera unavailable</string>
+    <string name="status_camera_permission_needed">Awaiting camera permission</string>
+    <string name="status_ocr_idle">Ready to scan</string>
+    <string name="status_ocr_capturing">Capturing frame…</string>
+    <string name="status_ocr_preprocessing">Enhancing image…</string>
+    <string name="status_ocr_recognizing">Recognizing text…</string>
+    <string name="status_ocr_done_fmt">Recognized %1$d lines (%2$d blocks)</string>
+    <string name="status_ocr_empty">No readable text detected in this frame</string>
+    <string name="status_ocr_error_prefix">OCR Error</string>
+
+    <!-- Results & Empty States -->
+    <string name="results_empty_title">Ready for Capture</string>
+    <string name="results_empty_hint">Point the camera at printed text, tap Capture, then tap Run OCR to extract readable paragraphs.</string>
+    <string name="results_captured_hint">Frame captured. Adjust preprocessing if needed and tap Run OCR.</string>
+    <string name="snackbar_copied">Extracted text copied to clipboard</string>
+    <string name="snackbar_nothing_to_copy">No extracted text to copy</string>
+    <string name="snackbar_saved_fmt">Saved text to %1$s</string>
+    <string name="snackbar_save_failed">Could not save TXT file</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_hero_illustration">Illustration of smartphone scanning printed document text</string>
+    <string name="cd_captured_preview">Captured document preview image</string>
+    <string name="cd_switch_camera">Switch between available cameras</string>
+    <string name="cd_toggle_flash">Toggle camera flash torch</string>
+    <string name="cd_rotate_image">Rotate captured image 90 degrees</string>
+    <string name="cd_preprocessing_settings">Open image preprocessing and OCR settings</string>
+    <string name="cd_copy_text">Copy recognized text to clipboard</string>
+    <string name="cd_save_txt">Save recognized text as TXT file</string>
+</resources>
